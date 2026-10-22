@@ -12,4 +12,4 @@ Aardvark.SceneGraph
 Aardvark.SceneGraph.Assimp
 Aardvark.Application.Utilities
 
-Aardvark.PixImage.ImageSharp
+Aardvark.PixImage.PixCodec

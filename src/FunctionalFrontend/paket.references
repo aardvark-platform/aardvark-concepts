@@ -11,8 +11,8 @@ Aardvark.Application.Slim.Vulkan
 Aardvark.SceneGraph
 Aardvark.SceneGraph.Assimp
 
-Aardvark.Service
 Aardvark.UI
+Aardvark.UI.Giraffe
 Aardvark.UI.Primitives
 Adaptify.MSBuild
 Aardium

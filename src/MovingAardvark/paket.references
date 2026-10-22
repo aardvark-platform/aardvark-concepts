@@ -11,4 +11,4 @@ Aardvark.Application.Slim.Vulkan
 Aardvark.SceneGraph
 Aardvark.SceneGraph.Assimp
 
-Aardvark.PixImage.ImageSharp 
+Aardvark.PixImage.PixCodec
